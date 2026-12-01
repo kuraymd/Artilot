@@ -1096,3 +1096,222 @@ body:not(.page-body) .site-footer {
     justify-content: flex-start;
   }
 }
+
+
+/* =========================
+   IHYLI CONTACT FORM
+   RETRO POP STYLE
+========================= */
+
+.contact-panel {
+  margin-top: 22px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.contact-heading {
+  margin-bottom: 30px;
+}
+
+.contact-heading .contact-kicker {
+  color: var(--sun);
+  font-family: "Fredoka", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.contact-heading h2 {
+  color: var(--paper);
+  font-family: "Fredoka", "M PLUS Rounded 1c", sans-serif;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.3;
+}
+
+.contact-heading > p:last-child {
+  color: var(--paper);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+/* フォーム全体 */
+.contact-form {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 24px;
+  width: 100%;
+}
+
+/* 各入力項目 */
+.contact-field {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  gap: 9px;
+  width: 100%;
+}
+
+.contact-field label {
+  display: block;
+  color: var(--paper);
+  font-size: 0.9rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.contact-field label .required {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 7px;
+  color: var(--ink);
+  background: var(--pink);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+/* 入力欄 */
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 50px;
+  margin: 0;
+  padding: 13px 15px;
+
+  color: var(--ink);
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+
+  font-family: "M PLUS Rounded 1c", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* 選択欄 */
+.contact-field select {
+  cursor: pointer;
+}
+
+/* お問い合わせ本文 */
+.contact-field textarea {
+  min-height: 170px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: #888;
+  opacity: 1;
+}
+
+/* フォーカス時 */
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: var(--sun);
+  box-shadow: 4px 4px 0 var(--sun);
+}
+
+/* 必須項目のエラー表示 */
+.contact-field-error {
+  color: var(--pink);
+  font-size: 0.78rem;
+}
+
+/* 迷惑メール対策用の項目は非表示 */
+.contact-honeypot {
+  display: none !important;
+}
+
+/* 個人情報について */
+.contact-privacy {
+  margin: 0;
+  color: rgba(251, 250, 244, 0.7);
+  font-size: 0.72rem;
+  line-height: 1.8;
+}
+
+/* 送信ボタン */
+.contact-submit {
+  display: flex;
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+
+  color: var(--ink);
+  background: var(--sun);
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--mint);
+
+  font-family: "Fredoka", "M PLUS Rounded 1c", sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.contact-submit:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--mint);
+}
+
+.contact-submit:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+/* 送信結果 */
+.contact-success,
+.contact-error {
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.7;
+}
+
+.contact-success {
+  color: #b9e25f;
+}
+
+.contact-error {
+  color: var(--pink);
+}
+
+[data-fs-success]:empty,
+[data-fs-error]:empty {
+  display: none;
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  .contact-panel {
+    padding: 24px 20px;
+  }
+
+  .contact-heading {
+    margin-bottom: 26px;
+  }
+
+  .contact-form {
+    gap: 22px;
+  }
+
+  .contact-field input,
+  .contact-field select,
+  .contact-field textarea {
+    font-size: 16px;
+  }
+}
