@@ -1315,3 +1315,30 @@ body:not(.page-body) .site-footer {
     font-size: 16px;
   }
 }
+
+
+/* お問い合わせパネルの幅を修正 */
+.contact-panel {
+  box-sizing: border-box;
+  width: auto !important;
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* フォーム内部の幅 */
+.contact-form {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 560px;
+}
+
+/* 入力欄のはみ出し防止 */
+.contact-field,
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
